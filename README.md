@@ -3,7 +3,9 @@
 Репозиторий содержит обученные веса YOLO-модели для детекции игроков в Counter-Strike 2.
 > (обучены на видеокарте https://github.com/kiberdans большое спасибо)
 > 
-> (демка https://youtu.be/NA4SwH3jxzY?si=tVdwvsVj_78qUI4J)
+## 🎬 Демонстрация
+
+[![Смотреть демонстрацию на YouTube](https://img.youtube.com/vi/NA4SwH3jxzY/hqdefault.jpg)](https://www.youtube.com/watch?v=NA4SwH3jxzY)
 >
 > (модель с kaggle https://www.kaggle.com/models/stalker9969/yolo-1417-cs2-player)
 ## 📊 О модели
