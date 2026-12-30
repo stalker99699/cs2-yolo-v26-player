@@ -6,7 +6,7 @@
 ## 🎬 Демонстрация
 
 [![Смотреть демонстрацию на YouTube](https://img.youtube.com/vi/NA4SwH3jxzY/hqdefault.jpg)](https://www.youtube.com/watch?v=NA4SwH3jxzY)
->
+
 > (модель с kaggle https://www.kaggle.com/models/stalker9969/yolo-1417-cs2-player)
 ## 📊 О модели
 
